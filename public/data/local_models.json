@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "dataset": "local_models",
-  "retrieved_at": "2026-12-16T13:57:21Z",
+  "retrieved_at": "2026-12-17T09:15:33Z",
   "source_summary": {
     "source_id": "huggingface",
     "source_name": "Hugging Face Hub API",
@@ -15,7 +15,7 @@
       "creator": "unsloth",
       "format": "GGUF",
       "downloads": 33426285,
-      "likes": 4081,
+      "likes": 4168,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -32,7 +32,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -42,7 +42,7 @@
       "creator": "AtomicChat",
       "format": "GGUF",
       "downloads": 13017502,
-      "likes": 3939,
+      "likes": 4090,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -59,7 +59,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -69,7 +69,7 @@
       "creator": "audio-cpp",
       "format": "GGUF",
       "downloads": 11382308,
-      "likes": 372,
+      "likes": 374,
       "license": "other",
       "tags": [
         "audio.cpp",
@@ -86,7 +86,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/audio-cpp/audio.cpp-gguf",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -96,7 +96,7 @@
       "creator": "unsloth",
       "format": "GGUF",
       "downloads": 9454147,
-      "likes": 6233,
+      "likes": 6240,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -113,7 +113,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -123,7 +123,7 @@
       "creator": "unsloth",
       "format": "GGUF",
       "downloads": 9278516,
-      "likes": 2310,
+      "likes": 2315,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -140,7 +140,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -150,7 +150,7 @@
       "creator": "unsloth",
       "format": "GGUF",
       "downloads": 8484698,
-      "likes": 1889,
+      "likes": 1893,
       "license": "other",
       "tags": [
         "gguf",
@@ -167,7 +167,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -177,7 +177,7 @@
       "creator": "ISTA-DASLab",
       "format": "GGUF",
       "downloads": 8354329,
-      "likes": 1276,
+      "likes": 1278,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -194,7 +194,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -204,7 +204,7 @@
       "creator": "OpenUncensored",
       "format": "GGUF",
       "downloads": 7538632,
-      "likes": 676,
+      "likes": 682,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -221,7 +221,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -231,7 +231,7 @@
       "creator": "SC117",
       "format": "GGUF",
       "downloads": 7272867,
-      "likes": 1355,
+      "likes": 1434,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -248,7 +248,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -258,7 +258,7 @@
       "creator": "unsloth",
       "format": "GGUF",
       "downloads": 6188503,
-      "likes": 1410,
+      "likes": 1414,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -275,7 +275,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -285,7 +285,7 @@
       "creator": "AtomicChat",
       "format": "GGUF",
       "downloads": 5387618,
-      "likes": 1380,
+      "likes": 1382,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -302,7 +302,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -312,7 +312,7 @@
       "creator": "huihui-ai",
       "format": "GGUF",
       "downloads": 5293060,
-      "likes": 2903,
+      "likes": 2917,
       "license": "apache-2.0",
       "tags": [
         "transformers",
@@ -329,7 +329,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -339,7 +339,7 @@
       "creator": "ornith-ai",
       "format": "GGUF",
       "downloads": 5073892,
-      "likes": 3489,
+      "likes": 3491,
       "license": "mit",
       "tags": [
         "transformers",
@@ -353,7 +353,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -363,7 +363,7 @@
       "creator": "ISTA-DASLab",
       "format": "GGUF",
       "downloads": 5044120,
-      "likes": 2321,
+      "likes": 2395,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -380,7 +380,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -407,7 +407,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -431,7 +431,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -441,7 +441,7 @@
       "creator": "0bserverx",
       "format": "GGUF",
       "downloads": 4010243,
-      "likes": 1027,
+      "likes": 1033,
       "license": "apache-2.0",
       "tags": [
         "transformers",
@@ -458,7 +458,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -485,7 +485,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/handy-computer/Qwen3-ASR-1.7B-gguf",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -512,7 +512,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -539,7 +539,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/handy-computer/parakeet-ultra-gguf",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -549,7 +549,7 @@
       "creator": "SC117",
       "format": "GGUF",
       "downloads": 3502094,
-      "likes": 1112,
+      "likes": 1113,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -566,7 +566,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -576,7 +576,7 @@
       "creator": "agentionai",
       "format": "GGUF",
       "downloads": 3410702,
-      "likes": 292,
+      "likes": 291,
       "license": "other",
       "tags": [
         "gguf",
@@ -593,7 +593,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -603,7 +603,7 @@
       "creator": "unsloth",
       "format": "GGUF",
       "downloads": 3396436,
-      "likes": 1084,
+      "likes": 1082,
       "license": "apache-2.0",
       "tags": [
         "transformers",
@@ -620,7 +620,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -630,7 +630,7 @@
       "creator": "unsloth",
       "format": "GGUF",
       "downloads": 3287493,
-      "likes": 1194,
+      "likes": 1197,
       "license": "apache-2.0",
       "tags": [
         "transformers",
@@ -647,7 +647,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -674,7 +674,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -684,7 +684,7 @@
       "creator": "Qwen",
       "format": "GGUF",
       "downloads": 3055076,
-      "likes": 236,
+      "likes": 238,
       "license": "apache-2.0",
       "tags": [
         "transformers",
@@ -701,7 +701,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -711,7 +711,7 @@
       "creator": "ukisai",
       "format": "GGUF",
       "downloads": 3026476,
-      "likes": 308,
+      "likes": 310,
       "license": "other",
       "tags": [
         "gguf",
@@ -728,7 +728,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/ukisai/Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -755,7 +755,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/byteshape/Qwen3.8-27B-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -765,7 +765,7 @@
       "creator": "bartowski",
       "format": "GGUF",
       "downloads": 2799417,
-      "likes": 46,
+      "likes": 48,
       "license": "Not Specified",
       "tags": [
         "gguf",
@@ -780,7 +780,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/bartowski/TheDrummer_Artemis-31B-v1.2-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -807,7 +807,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/turintech/gemma-4-E2B-it-Artemis-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -817,7 +817,7 @@
       "creator": "prism-ml",
       "format": "GGUF",
       "downloads": 2694751,
-      "likes": 248,
+      "likes": 249,
       "license": "apache-2.0",
       "tags": [
         "llama.cpp",
@@ -834,7 +834,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-gguf",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -861,7 +861,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -871,7 +871,7 @@
       "creator": "prism-ml",
       "format": "GGUF",
       "downloads": 2635155,
-      "likes": 71,
+      "likes": 72,
       "license": "apache-2.0",
       "tags": [
         "llama.cpp",
@@ -888,7 +888,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -898,7 +898,7 @@
       "creator": "DavidAU",
       "format": "GGUF",
       "downloads": 2580709,
-      "likes": 3811,
+      "likes": 3816,
       "license": "apache-2.0",
       "tags": [
         "gguf",
@@ -915,7 +915,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -925,7 +925,7 @@
       "creator": "unsloth",
       "format": "GGUF",
       "downloads": 2530790,
-      "likes": 138,
+      "likes": 139,
       "license": "other",
       "tags": [
         "gguf",
@@ -942,7 +942,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/Qwen-Image-2.1-Turbo-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -969,7 +969,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/peasantsmith/GLM-5.3-Flash-Maya-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -979,7 +979,7 @@
       "creator": "mradermacher",
       "format": "GGUF",
       "downloads": 2469158,
-      "likes": 312,
+      "likes": 313,
       "license": "apache-2.0",
       "tags": [
         "transformers",
@@ -996,7 +996,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/mradermacher/Ornith-1.5-9B-uncensored-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -1020,7 +1020,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/city96/umt5-xxl-encoder-gguf",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -1030,7 +1030,7 @@
       "creator": "peculiar-ragdoll",
       "format": "GGUF",
       "downloads": 2286959,
-      "likes": 360,
+      "likes": 359,
       "license": "mit",
       "tags": [
         "gguf",
@@ -1047,7 +1047,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     },
     {
@@ -1057,7 +1057,7 @@
       "creator": "unsloth",
       "format": "GGUF",
       "downloads": 2259938,
-      "likes": 1880,
+      "likes": 1883,
       "license": "apache-2.0",
       "tags": [
         "transformers",
@@ -1074,7 +1074,7 @@
       "last_modified": null,
       "source_url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF",
       "source_name": "Hugging Face Hub API",
-      "retrieved_at": "2026-12-16T13:57:28Z",
+      "retrieved_at": "2026-12-17T09:15:43Z",
       "verification_status": "verified"
     }
   ]
