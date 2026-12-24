@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "dataset": "releases",
-  "retrieved_at": "2026-12-23T09:33:18Z",
+  "retrieved_at": "2026-12-24T09:49:53Z",
   "source_summary": {
     "source_id": "github_releases",
     "source_name": "GitHub Releases API",
@@ -9,33 +9,48 @@
   },
   "data": [
     {
-      "source_id": "github-release:ggml-org/llama.cpp:494278516",
+      "source_id": "github-release:ggml-org/llama.cpp:495666627",
       "project": "ggml-org/llama.cpp",
       "category": "Local AI Runtime",
-      "title": "b13648",
-      "tag": "b13648",
+      "title": "b13683",
+      "tag": "b13683",
       "prerelease": true,
       "summary": "<details open>",
-      "published_at": "2026-12-23T08:54:38Z",
-      "event_date": "2026-12-23T08:23:35Z",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+      "published_at": "2026-12-24T05:27:49Z",
+      "event_date": "2026-12-24T04:21:34Z",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
-      "source_id": "github-release:ggml-org/llama.cpp:494258785",
+      "source_id": "github-release:ggml-org/llama.cpp:495653404",
       "project": "ggml-org/llama.cpp",
       "category": "Local AI Runtime",
-      "title": "b13647",
-      "tag": "b13647",
+      "title": "b13682",
+      "tag": "b13682",
       "prerelease": true,
       "summary": "<details open>",
-      "published_at": "2026-12-23T08:38:39Z",
-      "event_date": "2026-12-23T08:12:36Z",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13647",
+      "published_at": "2026-12-24T05:12:11Z",
+      "event_date": "2026-12-24T04:20:48Z",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
+      "verification_status": "verified"
+    },
+    {
+      "source_id": "github-release:ollama/ollama:495605965",
+      "project": "ollama/ollama",
+      "category": "Local AI Runtime",
+      "title": "v0.40.26",
+      "tag": "v0.40.26-rc1",
+      "prerelease": true,
+      "summary": "## What's Changed",
+      "published_at": "2026-12-24T04:43:37Z",
+      "event_date": "2026-12-24T04:00:55Z",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+      "source_name": "GitHub Releases API",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -50,7 +65,7 @@
       "event_date": "2026-12-22T16:00:58Z",
       "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -65,7 +80,7 @@
       "event_date": "2026-12-21T06:45:57Z",
       "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -80,7 +95,7 @@
       "event_date": "2026-12-19T07:55:59Z",
       "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -95,7 +110,7 @@
       "event_date": "2026-12-19T01:12:44Z",
       "source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -110,7 +125,7 @@
       "event_date": "2026-12-18T18:13:54Z",
       "source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.53",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -125,7 +140,7 @@
       "event_date": "2026-12-18T17:17:13Z",
       "source_url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.3",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -140,22 +155,7 @@
       "event_date": "2026-12-18T01:23:04Z",
       "source_url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
-      "verification_status": "verified"
-    },
-    {
-      "source_id": "github-release:ollama/ollama:487072293",
-      "project": "ollama/ollama",
-      "category": "Local AI Runtime",
-      "title": "v0.40.24",
-      "tag": "v0.40.24",
-      "prerelease": false,
-      "summary": "## MolmoWeb2",
-      "published_at": "2026-12-17T22:05:01Z",
-      "event_date": "2026-12-18T01:35:11Z",
-      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-      "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -170,7 +170,7 @@
       "event_date": "2026-12-11T15:34:15Z",
       "source_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -185,7 +185,7 @@
       "event_date": "2026-12-07T07:29:15Z",
       "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -200,7 +200,7 @@
       "event_date": "2026-12-07T16:47:29Z",
       "source_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -215,7 +215,7 @@
       "event_date": "2026-11-16T04:27:15Z",
       "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -230,7 +230,7 @@
       "event_date": "2025-09-30T06:07:16Z",
       "source_url": "https://github.com/microsoft/autogen/releases/tag/python-v0.7.5",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     },
     {
@@ -245,7 +245,7 @@
       "event_date": "2025-08-19T18:40:36Z",
       "source_url": "https://github.com/microsoft/autogen/releases/tag/python-v0.7.4",
       "source_name": "GitHub Releases API",
-      "retrieved_at": "2026-12-23T09:33:23Z",
+      "retrieved_at": "2026-12-24T09:49:58Z",
       "verification_status": "verified"
     }
   ]
